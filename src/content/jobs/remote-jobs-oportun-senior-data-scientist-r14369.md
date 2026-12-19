@@ -1,0 +1,17 @@
+---
+title: "Senior Data Scientist (R14369)"
+company: "Oportun"
+location: "Remote"
+jobType: "Engineering"
+
+
+link: "https://weworkremotely.com/remote-jobs/oportun-senior-data-scientist-r14369?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+---
+
+## About This Role
+
+This is a Engineering position at Oportun based in Remote.
+
+## How to Apply
+
+Click the Apply button to visit the company careers page for the full job description and to submit your application.
