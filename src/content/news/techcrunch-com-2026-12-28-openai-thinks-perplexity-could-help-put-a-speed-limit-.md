@@ -1,0 +1,14 @@
+---
+title: "Can a word-guessing game keep AI under control?"
+category: "Startups"
+date: "Dec 28, 2026"
+excerpt: "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+icon: "🚀"
+link: "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+---
+
+Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
+
+## Read More
+
+[Read the full article](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
